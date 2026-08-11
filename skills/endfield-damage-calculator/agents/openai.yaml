@@ -1,0 +1,4 @@
+interface:
+  display_name: "Endfield Damage Calculator"
+  short_description: "Reproduce Endfield damage from local raw tables"
+  default_prompt: "Use local Endfield data to audit mechanisms and calculate skill damage segment by segment, showing zones, timing, and missing inputs."

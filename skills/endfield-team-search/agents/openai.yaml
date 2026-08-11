@@ -1,0 +1,3 @@
+display_name: Endfield Team Search
+short_description: Optimize Endfield teams with auditable formulas.
+default_prompt: Search an Endfield team/build target from local data and report the auditable damage formula.
